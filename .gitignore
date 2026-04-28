@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.trae/
+
+build/
+dist/
+*.spec
+*.7z
+*.zip
+
+gifs/
+**/gifs/
